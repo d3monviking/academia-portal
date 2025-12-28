@@ -1,0 +1,5 @@
+cs101:programming:faculty2s:100:student3,student1
+dsa111:data structures:faculty1:210:student2
+cs69:vibe coding:siddarthkini:100:priyanshu
+math420:optimization:siddarthkini:50:priyanshu,student1
+aiml101:machine learning:siddarthkini:40:student2

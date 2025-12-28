@@ -1,0 +1,9 @@
+admin:admin1:adminpass:1
+student:student1:studpass:1
+faculty:faculty1:facpass:1
+student:student2:stud2pass:1
+student:student3:stud3pass:1
+faculty:faculty2s:facpass2s:1
+student:priyanshu:tigerroot:1
+faculty:siddarthkini:skini69:1
+student:rajat123:iiitb@student:1

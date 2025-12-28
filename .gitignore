@@ -1,0 +1,16 @@
+# Compiled binaries
+server
+client
+
+# Object files and deps
+*.o
+*.d
+
+# Build artifacts
+*.out
+*.log
+
+# OS / editor cruft
+*~
+*.swp
+.DS_Store
